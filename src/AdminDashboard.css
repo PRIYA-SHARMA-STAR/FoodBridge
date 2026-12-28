@@ -1,0 +1,380 @@
+
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 35px 5%;
+  background: #f8f7fc;
+  color: #33264d;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.admin-header h1 {
+  margin: 0 0 8px;
+  color: #6846a5;
+  font-size: 27px;
+}
+
+.admin-header p,
+.admin-welcome p {
+  color: #81788f;
+  margin: 0;
+  font-size: 14px;
+}
+
+.admin-back-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #7653b5;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.admin-back-btn:hover {
+  background: #5f3f99;
+  transform: translateY(-2px);
+}
+
+/* Welcome */
+.admin-welcome {
+  margin-bottom: 25px;
+}
+
+.admin-welcome h2,
+.admin-donations h2 {
+  margin-bottom: 8px;
+  color: #40305e;
+}
+
+/* Statistics */
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.admin-stat-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #eee8f7;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(65, 43, 100, 0.05);
+  transition: 0.3s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(65, 43, 100, 0.09);
+}
+
+.admin-stat-card h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #81788f;
+  margin: 0 0 15px;
+}
+
+.admin-stat-card strong {
+  font-size: 32px;
+  color: #7653b5;
+}
+
+/* Donations */
+.admin-donations {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #eee8f7;
+  box-shadow: 0 4px 15px rgba(65, 43, 100, 0.04);
+}
+
+.admin-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.admin-section-heading h2 {
+  margin-bottom: 7px;
+}
+
+.admin-section-heading p {
+  color: #81788f;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-total {
+  background: #f0eafa;
+  color: #6846a5;
+  padding: 9px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Table */
+.admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eeeaf4;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.admin-table th {
+  color: #6846a5;
+  background: #f6f2fc;
+  font-weight: 600;
+}
+
+.admin-table td {
+  color: #625970;
+}
+
+.admin-table tbody tr:hover {
+  background: #fbfaff;
+}
+
+/* Status */
+.admin-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.admin-status.available {
+  background: #e8f7ed;
+  color: #27834a;
+}
+
+.admin-status.claimed {
+  background: #fff1df;
+  color: #a96517;
+}
+
+/* Delete Button */
+.admin-delete-btn {
+  background: #fff0f0;
+  color: #d64545;
+  border: 1px solid #ffd2d2;
+  padding: 8px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.admin-delete-btn:hover {
+  background: #d64545;
+  color: white;
+}
+
+/* Empty State */
+.admin-empty {
+  text-align: center;
+  padding: 45px 15px;
+  color: #81788f;
+}
+
+.admin-empty h3 {
+  color: #6846a5;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.admin-footer {
+  text-align: center;
+  padding: 25px 10px 5px;
+  color: #958ba3;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-dashboard {
+    padding: 25px 4%;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-donations {
+    padding: 15px;
+  }
+
+  .admin-header h1 {
+    font-size: 23px;
+  }
+}
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-notification-wrapper {
+  position: relative;
+}
+
+.admin-notification-bell {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #e5def3;
+  border-radius: 12px;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.admin-notification-count {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #e05270;
+  color: white;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-notification-panel {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  width: 320px;
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 15px;
+  border: 1px solid #e9e2f3;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 35px rgba(50, 35, 80, 0.14);
+  z-index: 100;
+}
+
+.admin-notification-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.admin-notification-heading h3 {
+  margin: 0;
+  color: #40345c;
+  font-size: 17px;
+}
+
+.admin-notification-heading button {
+  border: none;
+  background: none;
+  color: #8260c5;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.admin-notification-item {
+  position: relative;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 9px;
+  background: #f8f5fc;
+  cursor: pointer;
+}
+
+.admin-notification-item.unread {
+  background: #f0eafd;
+  border-left: 3px solid #9270d5;
+}
+
+.admin-notification-item p {
+  margin: 0 0 6px;
+  padding-right: 28px;
+  color: #40345c;
+  font-size: 13px;
+}
+
+.admin-notification-item small {
+  color: #8b8298;
+  font-size: 11px;
+}
+
+.admin-notification-item span {
+  position: absolute;
+  top: 12px;
+  right: 10px;
+  color: #8260c5;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.admin-no-notifications {
+  padding: 20px 0;
+  color: #888;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .admin-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .admin-header-actions {
+    flex-wrap: wrap;
+  }
+
+  .admin-notification-panel {
+    position: fixed;
+    top: 90px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
